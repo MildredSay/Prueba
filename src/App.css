@@ -23,7 +23,9 @@ body{
 
 .Instrucciones{
   font-size: 0.95rem;
-  color: white;
+  line-height: 1.5;
+  color: #475569;
+  text-align: center;
 }
 
 .input2{
@@ -32,15 +34,20 @@ body{
   gap: 6px;
   font-size: 0.9rem;
   font-weight: 600;
+  color: #334155;
   min-width: 0;
 }
 
 .input{
-  padding: 10px;
-  border-radius: 10px;
-  border: none;
   width: 100%;
-  box-sizing: border-box;
+  padding: 11px 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #0f172a;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 .input:focus{
   outline: none;
