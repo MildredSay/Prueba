@@ -18,7 +18,7 @@ function App(){
     <div className="App"> 
       <p className="Instrucciones">Ingresa el rango mínimo y máximo para generar un número</p>
 
-        <div className="input">  
+        <div className="campo">  
           <div className = "input2"> 
           <p>Mínimo</p>
           <input type="number" value={estado} className="input" onChange={(e) => setEstado(e.target.value)} placeholder="Ingrese un número mínimo" />
