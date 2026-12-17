@@ -51,29 +51,42 @@ body{
 }
 .input:focus{
   outline: none;
+  background-color: #ffffff;
   box-shadow: 0 0 0 3px rgba(30, 41, 59, 0.5);
-}
-
-.input2:hover{
-  font-size: 25px;
+  border-color: gray;
 }
 
 .input:hover{
-  font-size: 15px;
+  border-color: #94a3b8;
 }
 
 .btn{
-  background-color: black;
-  color: white;
+  margin-top: 4px;
+  background-color: #111827;
+  color: #ffffff;
   border: none;
-  padding: 10px 20px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
   border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
 }
 .btn:hover{
   background-color: #1e293b;
-  font-size: 18px;
+  box-shadow: 0 6px 16px rgba(17,24,39,0.2);
   
 }
 .btn:active {
   transform: scale(0.98);
+}
+.resultado{
+  padding: 14px;
+  border-radius: 12px;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
 }

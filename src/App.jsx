@@ -32,7 +32,7 @@ function App(){
 
         <br/><br />
       <button className="btn" onClick={handleClick3}>Generar</button>
-      <h1>El número es: {estado3}</h1>
+      <h1 className="resultado">El número es: {estado3}</h1>
     </div>
   )
 }
