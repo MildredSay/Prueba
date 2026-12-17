@@ -3,7 +3,7 @@ body{
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  background-color: brown;
+  background-color: red;
   font-family: system-ui, -apple-system, sans-serif;
 }
 
