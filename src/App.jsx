@@ -26,11 +26,9 @@ function App(){
         <br/><br/>
           <div className="input2"> 
           <p>Máximo</p>
-        <input type="number" value={estado2} className="input" onChange={(e) => setEstado2(e.target.value)} placeholder="Ingrese un número máximo" />
+          <input type="number" value={estado2} className="input" onChange={(e) => setEstado2(e.target.value)} placeholder="Ingrese un número máximo" />
           </div>
         </div>
-
-        <br/><br />
       <button className="btn" onClick={handleClick3}>Generar</button>
       <h1 className="resultado">El número es: {estado3}</h1>
     </div>
